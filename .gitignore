@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+users.duckdb
+company_sales.duckdb
+company_databases/
+.venv/
+venv/
+.env
+*.duckdb
+app_backup.py
